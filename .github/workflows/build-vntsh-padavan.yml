@@ -17,6 +17,7 @@ on:
           - 'E8820V2'
           - 'ZTE_E8820S'
           - 'R6220'
+          - 'NEWIFI3'
 
       custom_ips:
         type: string
