@@ -13,6 +13,8 @@ on:
           - 'JSH-03'
           - 'ZY-L1'
           - 'ZY-L1-7620N'
+          - 'ZY-L1-7620N-NOAP'
+          - 'ZY-L1-7620N-NOAP-NOWB'
           - 'ZY-L1-7628N'
           - 'ZY-L1-7628N-NOAP'
           - 'ZY-L1-7628N-NOAP-NOWB'
